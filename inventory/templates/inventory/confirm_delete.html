@@ -1,0 +1,14 @@
+{% extends 'inventory/base.html' %}
+{% block title %}Confirm Delete{% endblock %}
+{% block content %}
+<h2 class="mb-3">Delete {{ object_type|capfirst }}</h2>
+<div class="card border-danger"><div class="card-body">
+  <p class="lead">Are you sure you want to delete the {{ object_type }} <strong>"{{ object_name }}"</strong>?</p>
+  <p class="text-muted">This action cannot be undone.</p>
+  <form method="post">
+    {% csrf_token %}
+    <button type="submit" class="btn btn-danger"><i class="bi bi-trash"></i> Yes, delete</button>
+    <a href="{% url cancel_url %}" class="btn btn-secondary">Cancel</a>
+  </form>
+</div></div>
+{% endblock %}

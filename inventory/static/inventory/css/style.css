@@ -1,0 +1,12 @@
+body { background: #f4f6f9; }
+.sidebar { background: #212529; min-height: 100vh; }
+.sidebar .brand { color: #fff; font-size: 1.3rem; font-weight: 600; text-decoration: none; }
+.sidebar .nav-link, #mobileMenu .nav-link { color: #adb5bd; border-radius: .375rem; margin-bottom: 2px; }
+.sidebar .nav-link:hover, #mobileMenu .nav-link:hover { color: #fff; background: #343a40; }
+.sidebar .nav-link.active, #mobileMenu .nav-link.active { color: #fff; background: #0d6efd; }
+.card { border-radius: .75rem; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+.stat-card { border-left-width: 5px; }
+.thumb { width: 48px; height: 48px; object-fit: cover; border-radius: .375rem; border: 1px solid #dee2e6; }
+.thumb-empty { display: flex; align-items: center; justify-content: center; color: #adb5bd; background: #f8f9fa; }
+.detail-empty { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 220px; color: #adb5bd; background: #f8f9fa; font-size: 2rem; }
+.detail-empty div { font-size: 1rem; }

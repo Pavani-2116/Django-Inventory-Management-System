@@ -1,0 +1,7 @@
+<ul class="nav flex-column">
+  <li class="nav-item"><a class="nav-link {% if request.resolver_match.url_name == 'dashboard' %}active{% endif %}" href="{% url 'dashboard' %}"><i class="bi bi-speedometer2"></i> Dashboard</a></li>
+  <li class="nav-item"><a class="nav-link {% if 'product' in request.resolver_match.url_name %}active{% endif %}" href="{% url 'product_list' %}"><i class="bi bi-box"></i> Products</a></li>
+  <li class="nav-item"><a class="nav-link {% if 'category' in request.resolver_match.url_name %}active{% endif %}" href="{% url 'category_list' %}"><i class="bi bi-tags"></i> Categories</a></li>
+  <li class="nav-item"><a class="nav-link {% if 'brand' in request.resolver_match.url_name %}active{% endif %}" href="{% url 'brand_list' %}"><i class="bi bi-award"></i> Brands</a></li>
+  <li class="nav-item"><a class="nav-link" href="/admin/"><i class="bi bi-gear"></i> Django Admin</a></li>
+</ul>

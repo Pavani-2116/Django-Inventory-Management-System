@@ -1,0 +1,27 @@
+{% extends 'inventory/base.html' %}
+{% block title %}{{ product.product_name }}{% endblock %}
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-3">
+  <h2 class="mb-0">Product Details</h2>
+  <a href="{% url 'product_list' %}" class="btn btn-outline-secondary"><i class="bi bi-arrow-left"></i> Back</a>
+</div>
+<div class="card"><div class="card-body"><div class="row g-4">
+  <div class="col-md-4">
+    {% if product.image %}<img src="{{ product.image.url }}" class="img-fluid rounded border" alt="{{ product.product_name }}">
+    {% else %}<div class="detail-empty rounded border"><i class="bi bi-image"></i><div>No image</div></div>{% endif %}
+  </div>
+  <div class="col-md-8">
+    <h3>{{ product.product_name }}</h3>
+    <p class="text-muted">{{ product.description|linebreaksbr }}</p>
+    <table class="table table-borderless w-auto">
+      <tr><th>Price</th><td>{{ product.price }}</td></tr>
+      <tr><th>Brand</th><td>{{ product.brand.brand_name }}</td></tr>
+      <tr><th>Category</th><td>{{ product.category.category_name }}</td></tr>
+      <tr><th>Stock</th><td>{{ product.stock_quantity }}</td></tr>
+      <tr><th>Added</th><td>{{ product.created_at|date:"d M Y, H:i" }}</td></tr>
+    </table>
+    <a href="{% url 'product_update' product.pk %}" class="btn btn-primary"><i class="bi bi-pencil"></i> Edit</a>
+    <a href="{% url 'product_delete' product.pk %}" class="btn btn-danger"><i class="bi bi-trash"></i> Delete</a>
+  </div>
+</div></div></div>
+{% endblock %}
