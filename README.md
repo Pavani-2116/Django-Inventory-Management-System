@@ -154,7 +154,7 @@ Install the following:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Django-Inventory-Management-System.git
+git clone https://github.com/Pavani-2116/Django-Inventory-Management-System.git
 ```
 
 Navigate into the project folder:
